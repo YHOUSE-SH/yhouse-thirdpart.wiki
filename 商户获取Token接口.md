@@ -1,7 +1,7 @@
 
 ***
 1. 接口说明:
-   *  使用场景:  合作商户平台开通YHOUSE会员卡。
+   *  使用场景:  合作商户平台登录YHOUSE平台
    *  授权说明:  悦会提供授权商户号和密钥
    *  接口请求方式:  POST
    *  数据格式:  JSON
@@ -9,10 +9,10 @@
        * YHOUSE授权商户
            * 授权商户号 (YHOUSE提供)
            * 授权商户密钥 (YHOUSE提供)
-           * 售卖商品映射 (双方合作提供)
+           * 接口返回Token有效期1小时，一次登录有效
 2. 接口地址
-   * 测试地址:https://api-test.yhouse.com/m/external/vipCard
-   * 生产环境:https://api.yhouse.com/m/external/vipCard
+   * 测试地址:https://api-test.yhouse.com/m/external/getToken
+   * 生产环境:https://api.yhouse.com/m/external/getToken
 3. 请求头信息:
    * Accept:application/json;charset=UTF-8
    * Content-Type:application/json 
@@ -64,18 +64,11 @@
            <td>26197022481</td>
         </tr>
         <tr>
-           <td>skuId</td>
+           <td>name</td>
            <td>String</td>
-           <td>Y</td>
-           <td>商户平台商品ID</td>
-           <td>XS27022481</td>
-        </tr>
-        <tr>
-           <td>serialNumber</td>
-           <td>String</td>
-           <td>Y</td>
-           <td>商户平台订单流水号</td>
-           <td>PSA323221947161533</td>
+           <td>N</td>
+           <td>商户平台用户昵称</td>
+           <td>小易</td>
         </tr>
        </tbody>
      </table>
@@ -89,7 +82,7 @@
 	"message": "success",
 	"detail": "",
 	"data": {
-		"orderNumber": "781139162151938341627"
+		"token": "A631CD5C85A6D7920F1A085BB13B70CD"
 	}
     }
 </pre>
