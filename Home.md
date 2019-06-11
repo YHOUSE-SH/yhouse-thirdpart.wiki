@@ -15,7 +15,7 @@
           4. 将上述字符串进行 md5 加密，然后返回大写形式.
 
 2. 接口调用流程:
- <img 
+ ![流程](https://github.com/YHOUSE-SH/yhouse-thirdpart/blob/master/doc/pics/image2019-6-5%2011_47_5.png)
 3. 接口列表
       1. 商户联合登录:
         1. 获取Token方式
