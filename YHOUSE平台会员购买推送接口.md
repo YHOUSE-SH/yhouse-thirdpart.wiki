@@ -9,8 +9,7 @@
            * 授权商户密钥 (YHOUSE提供)
            * 售卖商品映射 (双方合作提供)
 2. 接口地址
-   * 测试地址:https://api-test.yhouse.com/m/external/vipCard
-   * 生产环境:https://api.yhouse.com/m/external/vipCard
+    该地址由商户平台提供
 3. 请求头信息:
    * Accept:application/json;charset=UTF-8
    * Content-Type:application/json 
@@ -27,30 +26,16 @@
        </thead>
       <tbody>
         <tr>
-           <td>timestamp</td>
-           <td>Long</td>
-           <td>Y</td>
-           <td>当前时间戳</td>
-           <td>1560247747</td>
-        </tr>
-        <tr>
-           <td>partnerNo</td>
+           <td>yid</td>
            <td>String</td>
            <td>Y</td>
-           <td>悦会提供的商户号</td>
-           <td>PN0001</td>
-        </tr>
-        <tr>
-           <td>sign</td>
-           <td>String</td>
-           <td>Y</td>
-           <td>参数签名</td>
-           <td>B59C67BF196A4758191E42F76670CEBA</td>
+           <td>YHOUSE平台用户ID</td>
+           <td>XS124243444</td>
         </tr>
         <tr>
            <td>uid</td>
            <td>String</td>
-           <td>Y</td>
+           <td>N</td>
            <td>商户平台用户ID</td>
            <td>XS124243444</td>
         </tr>
@@ -58,22 +43,43 @@
            <td>mobile</td>
            <td>Long</td>
            <td>N</td>
-           <td>商户平台用户手机号(需加入混淆值 mobile+12345678912)</td>
+           <td>YHOUSE平台用户手机号(需加入混淆值 mobile+12345678912)</td>
            <td>26197022481</td>
+        </tr>
+        <tr>
+           <td>pno</td>
+           <td>String</td>
+           <td>Y</td>
+           <td>悦会提供的商户号</td>
+           <td>PN0001</td>
         </tr>
         <tr>
            <td>skuId</td>
            <td>String</td>
-           <td>Y</td>
+           <td>N</td>
            <td>商户平台商品ID</td>
            <td>XS27022481</td>
         </tr>
         <tr>
-           <td>serialNumber</td>
+           <td>orderNumber</td>
            <td>String</td>
            <td>Y</td>
-           <td>商户平台订单流水号</td>
+           <td>YHOUSE平台订单流水号</td>
            <td>PSA323221947161533</td>
+        </tr>
+        <tr>
+           <td>timestamp</td>
+           <td>Long</td>
+           <td>Y</td>
+           <td>当前时间戳</td>
+           <td>1560247747</td>
+        </tr>
+        <tr>
+           <td>sign</td>
+           <td>String</td>
+           <td>Y</td>
+           <td>参数签名</td>
+           <td>B59C67BF196A4758191E42F76670CEBA</td>
         </tr>
        </tbody>
      </table>
@@ -87,16 +93,16 @@
 	"message": "success",
 	"detail": "",
 	"data": {
-		"orderNumber": "781139162151938341627"
+		"serialNumber": "商户订单号"
 	}
     }
 </pre>
   异常返回示例
 <pre>
     {
-	"code": "P10000",
-	"message": "success",
-	"detail": "参数uid为空",
+	"code": "xxx",//xxx为非0
+	"message": "xxxx",//xxxx错误信息
+	"detail": "xxxxx", //xxxxx错误信息详情
 	"data": null
     }
 </pre>
