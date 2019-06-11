@@ -18,10 +18,10 @@
  ![流程](https://github.com/YHOUSE-SH/yhouse-thirdpart/blob/master/doc/pics/image2019-6-5%2011_47_5.png)
 3. 接口列表
       1. 商户联合登录:
-        1. 获取Token方式
-          1. 调用获取token接口,接口返回token
-          2. 使用返回的token,直接请求YHOUSE平台
-        2. 直接登录
+         1. 获取Token方式
+            1. 调用获取token接口,接口返回token
+            2. 使用返回的token,直接请求YHOUSE平台
+         2. 直接登录
       2. 商户开通YHOUSE会员卡
       3. YHOUSE推送会员    
 4. 代码示例
