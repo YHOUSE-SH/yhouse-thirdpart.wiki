@@ -8,13 +8,19 @@
            * 授权商户号 (YHOUSE提供)
            * 授权商户密钥 (YHOUSE提供)
            * 接口返回Token有效期1小时，一次登录有效
-2. 接口地址
+
+2. 接口流程
+![接口流程](https://github.com/YHOUSE-SH/yhouse-thirdpart/blob/master/doc/pics/login.png)
+
+3. 接口地址
    * 测试地址:https://api-test.yhouse.com/m/external/getToken
    * 生产环境:https://api.yhouse.com/m/external/getToken
-3. 请求头信息:
+
+4. 请求头信息:
    * Accept:application/json;charset=UTF-8
    * Content-Type:application/json 
-4. 请求参数信息: <br/>
+
+5. 请求参数信息: <br/>
      <table>
       <thead>
         <tr>
@@ -70,8 +76,9 @@
         </tr>
        </tbody>
      </table>
-<BR/>
-5. 请求返回
+<br/>
+
+6. 请求返回
 <br/ >
  正常返回示例:
 <pre>
