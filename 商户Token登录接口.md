@@ -1,8 +1,8 @@
 1. 接口说明:
    *  使用场景:  合作商户平台登录YHOUSE平台
    *  授权说明:  获取Token接口提供的token
-   *  接口请求方式:  POST
-   *  数据格式:  JSON
+   *  接口请求方式:  GET
+   *  数据格式:  text/html
    *  访问限制: <br/>
          * token (YHOUSE getToken接口提供)
 2. 接口地址
