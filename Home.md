@@ -25,5 +25,18 @@
       2. 商户开通YHOUSE会员卡
       3. YHOUSE推送会员    
 4. 代码示例
-
+ <pre>
+        Map<String,String> map = new HashMap<String,String>();
+        map.put("uid","XP019371");
+        map.put("partnerNo","PX0001");
+        map.put("mobile",null);
+        map.put("name","小一");
+        map.put("timestamp","1560311049");
+        String secretKey = "xp12031ne1321sa3234";
+        String sign = SignUtil.sign(map,secretKey);
+        System.out.println("sign:"+sign);
+        map.put("sign",sign);
+        boolean isVerified = SignUtil.verify(map,secretKey);
+        System.out.println("isVerified:"+isVerified);
+</pre>
 5. 常见问题
