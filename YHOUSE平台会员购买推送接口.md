@@ -8,14 +8,17 @@
            * 授权商户号 (YHOUSE提供)
            * 授权商户密钥 (YHOUSE提供)
            * 售卖商品映射 (双方合作提供)
-2. 接口地址<br/>
-    该地址由商户平台提供
-3. 接口流程
+2. 接口流程
  ![接口流程](https://github.com/YHOUSE-SH/yhouse-thirdpart/blob/master/doc/pics/push.png)
-3. 请求头信息:
+
+3. 接口地址<br/>
+    该地址由商户平台提供
+
+4. 请求头信息:
    * Accept:application/json;charset=UTF-8
    * Content-Type:application/json 
-4. 请求参数信息: <br/>
+
+5. 请求参数信息: <br/>
      <table>
       <thead>
         <tr>
@@ -86,7 +89,7 @@
        </tbody>
      </table>
 <BR/>
-5. 请求返回
+6. 请求返回
 <br/ >
  正常返回示例:
 <pre>
