@@ -6,11 +6,10 @@
    *  访问限制: <br/>
          * token (YHOUSE getToken接口提供)
 2. 接口地址
-   * 测试地址:https://api-test.yhouse.com/m/external/redirectLogin
-   * 生产环境:https://api.yhouse.com/m/external/redirectLogin
+   * 测试地址:https://http://m-test.yhouse.com/m/joint-login/
+   * 生产环境:http://m.yhouse.com/m/joint-login/
 3. 请求头信息:
-   * Accept:application/json;charset=UTF-8
-   * Content-Type:application/json 
+    无
 4. 请求参数信息: <br/>
      <table>
       <thead>
@@ -41,24 +40,4 @@
      </table>
 <BR/>
 5. 请求返回
-<br/ >
- 正常返回示例:
-<pre>
-    {
-	"code": 0,
-	"message": "success",
-	"detail": "",
-	"data": {
-		xxxxx //返回YHOUSE平台登录信息,无需理会
-	}
-    }
-</pre>
-  异常返回示例
-<pre>
-    {
-	"code": "P10000",
-	"message": "success",
-	"detail": "参数uid为空",
-	"data": null
-    }
-</pre>
+   ----登录成功，跳转指定页面
