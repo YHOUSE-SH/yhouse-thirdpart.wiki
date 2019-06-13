@@ -6,8 +6,8 @@
    *  访问限制: <br/>
          * token (YHOUSE getToken接口提供)
 2. 接口地址
-   * 测试地址:https://http://m-test.yhouse.com/m/joint-login/
-   * 生产环境:http://m.yhouse.com/m/joint-login/
+   * 测试地址:https://m-test.yhouse.com/m/joint-login/
+   * 生产环境:https://m.yhouse.com/m/joint-login/
 3. 请求头信息:
     无
 4. 请求参数信息: <br/>
