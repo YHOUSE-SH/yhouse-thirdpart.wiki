@@ -15,8 +15,7 @@
     该地址由商户平台提供
 
 4. 请求头信息:
-   * Accept:application/json;charset=UTF-8
-   * Content-Type:application/json 
+   * Content-Type:application/x-www-form-urlencoded; charset=utf-8
 
 5. 请求参数信息: <br/>
      <table>
@@ -76,8 +75,8 @@
            <td>timestamp</td>
            <td>Long</td>
            <td>Y</td>
-           <td>当前unix时间戳(不包含毫秒)</td>
-           <td>1560247747</td>
+           <td>当前unix时间戳(包含毫秒)</td>
+           <td>15602477473209</td>
         </tr>
         <tr>
            <td>sign</td>
