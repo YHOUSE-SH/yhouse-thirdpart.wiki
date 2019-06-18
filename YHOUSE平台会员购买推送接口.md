@@ -76,7 +76,7 @@
            <td>Long</td>
            <td>Y</td>
            <td>当前unix时间戳(包含毫秒)</td>
-           <td>15602477473209</td>
+           <td>1560851373957</td>
         </tr>
         <tr>
            <td>sign</td>
