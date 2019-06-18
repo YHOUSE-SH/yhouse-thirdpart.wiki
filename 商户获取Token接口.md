@@ -36,8 +36,8 @@
            <td>timestamp</td>
            <td>Long</td>
            <td>Y</td>
-           <td>当前unix时间戳(不包含毫秒)</td>
-           <td>1560247747</td>
+           <td>当前unix时间戳(包含毫秒)</td>
+           <td>1560851373957</td>
         </tr>
         <tr>
            <td>partnerNo</td>
