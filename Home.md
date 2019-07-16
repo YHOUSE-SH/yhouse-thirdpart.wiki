@@ -14,7 +14,7 @@
           3. 在上述参数拼接字符串的末尾加上 **secretKey** (YHOUSE提供)
           4. 将上述字符串进行 md5 加密，然后返回大写形式.
           5. [示例代码](https://github.com/YHOUSE-SH/yhouse-thirdpart/blob/master/SignUtil.java)
-          6.注意点:<red>当值为空时,值为空值,但是对应参数还是要参与加签的</red>
+          6. 注意点:<red>当值为空时,值为空值,但是对应参数还是要参与加签的</red>
 
 3. 接口列表
       1. 商户联合登录:
