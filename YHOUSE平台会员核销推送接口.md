@@ -145,24 +145,24 @@
      </table>
 <BR/>
 示例:
-``` java> > 
-> {
-> 	"orderNumber": "7880355938260418560",
-> 	"quantity": "1",
-> 	"cardName": "酒店次卡（1次）",
-> 	"city": "南京",
-> 	"payTime": "2019-11-06 17:44:59",
-> 	"mobile": "30697602894",
-> 	"cardPackageId": "43907355",
-> 	"uid": "3213452",
-> 	"payAmount": "298.00",
-> 	"ecId": "A25145450-E25345447",
-> 	"price": "398.00",
-> 	"vipPrice": "298.00",
-> 	"goodsName": "嘉定喜来登酒店",
-> 	"classifyName": "星级酒店",
-> 	"skuId": "W802"
-> }
+``` java
+ {
+ 	"orderNumber": "7880355938260418560",
+ 	"quantity": "1",
+ 	"cardName": "酒店次卡（1次）",
+ 	"city": "南京",
+ 	"payTime": "2019-11-06 17:44:59",
+ 	"mobile": "30697602894",
+ 	"cardPackageId": "43907355",
+ 	"uid": "3213452",
+ 	"payAmount": "298.00",
+ 	"ecId": "A25145450-E25345447",
+ 	"price": "398.00",
+ 	"vipPrice": "298.00",
+ 	"goodsName": "嘉定喜来登酒店",
+ 	"classifyName": "星级酒店",
+ 	"skuId": "W802"
+ }
 ```
 6. 请求返回
 <br/ >
