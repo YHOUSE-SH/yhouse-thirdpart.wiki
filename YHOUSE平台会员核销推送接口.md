@@ -122,14 +122,14 @@
         </tr>
         <tr>
            <td>payTime</td>
-           <td>Double</td>
+           <td>Date</td>
            <td>Y</td>
            <td>支付时间</td>
            <td>2019-11-06 17:44:59</td>
         </tr>
         <tr>
            <td>quantity</td>
-           <td>Double</td>
+           <td>Integer</td>
            <td>Y</td>
            <td>数量</td>
            <td>2019-11-06 17:44:59</td>
