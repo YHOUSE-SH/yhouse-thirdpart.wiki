@@ -145,7 +145,7 @@
      </table>
 <BR/>
 示例:
-
+<pre>
  {
  	"orderNumber": "7880355938260418560",
  	"quantity": "1",
@@ -163,7 +163,7 @@
  	"classifyName": "星级酒店",
  	"skuId": "W802"
  }
-
+</pre>
 6. 请求返回
 <br/ >
  正常返回示例:
