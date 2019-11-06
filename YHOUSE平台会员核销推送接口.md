@@ -145,7 +145,7 @@
      </table>
 <BR/>
 示例:
-```
+```json
 {
 	"orderNumber": "7880355938260418560",
 	"quantity": "1",
