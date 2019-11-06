@@ -39,7 +39,7 @@
         <tr>
            <td>mobile</td>
            <td>Long</td>
-           <td>Y</td>
+           <td>N</td>
            <td>YHOUSE平台用户手机号(需加入混淆值 mobile+12345678912)</td>
            <td>30697602894</td>
         </tr>
@@ -66,8 +66,8 @@
         </tr>
         <tr>
            <td>city</td>
-           <td>Double</td>
-           <td>Y</td>
+           <td>String</td>
+           <td>N</td>
            <td>核销城市名</td>
            <td>南京</td>
         </tr>
