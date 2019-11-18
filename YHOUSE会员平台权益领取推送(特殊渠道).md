@@ -51,13 +51,6 @@
            <td>43907355</td>
         </tr>
         <tr>
-           <td>cardPackageId</td>
-           <td>String</td>
-           <td>Y</td>
-           <td>卡包ID</td>
-           <td>43907355</td>
-        </tr>
-        <tr>
            <td>cardName</td>
            <td>String</td>
            <td>Y</td>
