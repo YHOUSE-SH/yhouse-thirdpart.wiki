@@ -81,7 +81,8 @@
  	"quantity": "1",
  	"payTime": "2019-11-06 17:44:59",
  	"uid": "3213452",
- 	"skuId": "W802"
+ 	"skuId": "W802",
+        "sign":"EXOUDYATSYD0AUYSAUSATSTGSTA9"
  }
 </pre>
 6. 请求返回
