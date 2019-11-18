@@ -51,18 +51,18 @@
            <td>7880355938260418560</td>
         </tr>
         <tr>
+           <td>collectStatus</td>
+           <td>Integer</td>
+           <td>Y</td>
+           <td>领取状态</td>
+           <td>1</td>
+        </tr>
+        <tr>
            <td>payTime</td>
            <td>Date</td>
            <td>Y</td>
            <td>支付时间</td>
            <td>2019-11-06 17:44:59</td>
-        </tr>
-        <tr>
-           <td>quantity</td>
-           <td>Integer</td>
-           <td>Y</td>
-           <td>数量</td>
-           <td>1</td>
         </tr>
         <tr>
            <td>sign</td>
@@ -78,10 +78,10 @@
 <pre>
  {
  	"orderNumber": "7880355938260418560",
- 	"quantity": "1",
  	"payTime": "2019-11-06 17:44:59",
  	"uid": "3213452",
  	"skuId": "W802",
+        "collectStatus":1,// 1表示领取成功  0 表示领取失败
         "sign":"EXOUDYATSYD0AUYSAUSATSTGSTA9"
  }
 </pre>
@@ -89,21 +89,9 @@
 <br/ >
  正常返回示例:
 <pre>
-    {
-	"code": 0,
-	"message": "success",
-	"detail": "",
-	"data": {
-	    "msgId":"2134284474747"
-	}
-    }
+   按照定制返回
 </pre>
   异常返回示例
 <pre>
-    {
-	"code": "xxx",//xxx为非0
-	"message": "xxxx",//xxxx错误信息
-	"detail": "xxxxx", //xxxxx错误信息详情
-	"data": null
-    }
+   待补充
 </pre>
