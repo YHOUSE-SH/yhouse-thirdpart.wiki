@@ -37,32 +37,11 @@
            <td>3213452</td>
         </tr>
         <tr>
-           <td>mobile</td>
-           <td>Long</td>
-           <td>N</td>
-           <td>YHOUSE平台用户手机号(需加入混淆值 mobile+12345678912)</td>
-           <td>30697602894</td>
-        </tr>
-        <tr>
-           <td>cardPackageId</td>
+           <td>skuId</td>
            <td>String</td>
            <td>Y</td>
-           <td>使用会员档位卡包ID</td>
-           <td>43907355</td>
-        </tr>
-        <tr>
-           <td>cardName</td>
-           <td>String</td>
-           <td>Y</td>
-           <td>卡包名</td>
-           <td>W802</td>
-        </tr>
-        <tr>
-           <td>city</td>
-           <td>String</td>
-           <td>N</td>
-           <td>核销城市名</td>
-           <td>南京</td>
+           <td>开通会员档位使用skuId</td>
+           <td>L7305</td>
         </tr>
         <tr>
            <td>orderNumber</td>
@@ -70,48 +49,6 @@
            <td>Y</td>
            <td>订单号</td>
            <td>7880355938260418560</td>
-        </tr>
-        <tr>
-           <td>goodsName</td>
-           <td>String</td>
-           <td>Y</td>
-           <td>YHOUSE权益名称</td>
-           <td>嘉定喜来登酒店</td>
-        </tr>
-        <tr>
-           <td>classifyName</td>
-           <td>String</td>
-           <td>Y</td>
-           <td>YHOUSE权益类别名</td>
-           <td>星级酒店</td>
-        </tr>
-        <tr>
-           <td>ecId</td>
-           <td>String</td>
-           <td>Y</td>
-           <td>对应权益ID</td>
-           <td>A25145450-E25345447</td>
-        </tr>
-        <tr>
-           <td>price</td>
-           <td>Double</td>
-           <td>Y</td>
-           <td>原价</td>
-           <td>398.00</td>
-        </tr>
-        <tr>
-           <td>vipPrice</td>
-           <td>Double</td>
-           <td>Y</td>
-           <td>会员价</td>
-           <td>298.00</td>
-        </tr>
-        <tr>
-           <td>payAmount</td>
-           <td>Double</td>
-           <td>Y</td>
-           <td>支付价格</td>
-           <td>298.00</td>
         </tr>
         <tr>
            <td>payTime</td>
@@ -142,18 +79,8 @@
  {
  	"orderNumber": "7880355938260418560",
  	"quantity": "1",
- 	"cardName": "酒店次卡（1次）",
- 	"city": "南京",
  	"payTime": "2019-11-06 17:44:59",
- 	"mobile": "30697602894",
- 	"cardPackageId": "43907355",
  	"uid": "3213452",
- 	"payAmount": "298.00",
- 	"ecId": "A25145450-E25345447",
- 	"price": "398.00",
- 	"vipPrice": "298.00",
- 	"goodsName": "嘉定喜来登酒店",
- 	"classifyName": "星级酒店",
  	"skuId": "W802"
  }
 </pre>
