@@ -62,7 +62,7 @@
            <td>Integer</td>
            <td>Y</td>
            <td>数量</td>
-           <td>2019-11-06 17:44:59</td>
+           <td>1</td>
         </tr>
         <tr>
            <td>sign</td>
