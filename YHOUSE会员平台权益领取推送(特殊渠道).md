@@ -15,7 +15,7 @@
     该地址由商户平台提供
 
 4. 请求头信息:
-   * Content-Type:application/x-www-form-urlencoded; charset=utf-8
+   * Content-Type:application/json;charset=UTF-8
 
 5. 请求参数信息: <br/>
      <table>
